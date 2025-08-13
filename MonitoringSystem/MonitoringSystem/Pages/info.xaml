@@ -1,0 +1,40 @@
+﻿<Window x:Class="MonitoringSystem.Pages.info"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MonitoringSystem.Pages"
+        mc:Ignorable="d"
+        Title="Information" Height="450" Width="800">
+    <Grid Background="Lavender">
+        <Border BorderBrush="Black" BorderThickness="1" CornerRadius="20" Margin="30" Background="PeachPuff">
+            <Grid>
+                <Label Margin="20,10,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" x:Name="MachineName" FontSize="16" FontWeight="Bold"/>
+                <DataGrid Margin="20 40 20 20" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" x:Name="dg1">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Режим работы" IsReadOnly="True" Width="Auto" Binding="{Binding WorkMode}"/>
+                        <DataGridTextColumn Header="Системный статус" IsReadOnly="True" Width="Auto" Binding="{Binding SystemState}"/>
+                        <DataGridTextColumn Header="MUSP" IsReadOnly="True" Width="Auto" Binding="{Binding MUSP}"/>
+                        <DataGridTextColumn Header="CONP" IsReadOnly="True" Width="Auto" Binding="{Binding CONP}"/>
+                        <DataGridTextColumn Header="ASPEPN" IsReadOnly="True" Width="Auto" Binding="{Binding ASPEPN}"/>
+                        <DataGridTextColumn Header="SPEPNREQ" IsReadOnly="True" Width="Auto" Binding="{Binding SPEPNREQ}"/>
+                        <DataGridTextColumn Header="REAZ" IsReadOnly="True" Width="Auto" Binding="{Binding REAZ}"/>
+                        <DataGridTextColumn Header="COMU" IsReadOnly="True" Width="Auto" Binding="{Binding COMU}"/>
+                        <DataGridTextColumn Header="CEFA" IsReadOnly="True" Width="Auto" Binding="{Binding CEFA}"/>
+                        <DataGridTextColumn Header="Смена JOG" IsReadOnly="True" Width="Auto" Binding="{Binding SwitchJOG}"/>
+                        <DataGridTextColumn Header="Смена шпинделей" IsReadOnly="True" Width="Auto" Binding="{Binding SwitchSpindle}"/>
+                        <DataGridTextColumn Header="Подача смены" IsReadOnly="True" Width="Auto" Binding="{Binding SwitchFeed}"/>
+                        <DataGridTextColumn Header="Скорость шпинделя" IsReadOnly="True" Width="Auto" Binding="{Binding SpindleSpeed}"/>
+                        <DataGridTextColumn Header="Подача" IsReadOnly="True" Width="Auto" Binding="{Binding Feed}"/>
+                        <DataGridTextColumn Header="Название программы" IsReadOnly="True" Width="Auto" Binding="{Binding ProgramName}"/>
+                        <DataGridTextColumn Header="Номер программного блока" IsReadOnly="True" Width="Auto" Binding="{Binding NumberProgramBlock}"/>
+                        <DataGridTextColumn Header="Номер инструмента" IsReadOnly="True" Width="Auto" Binding="{Binding ToolNumber}"/>
+                        <DataGridTextColumn Header="Номер корректировочного инструмента" IsReadOnly="True" Width="Auto" Binding="{Binding CorrectorToolNumber}"/>
+                        <DataGridTextColumn Header="Простой машины" IsReadOnly="True" Width="Auto" Binding="{Binding MachineDownTime}"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+                
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

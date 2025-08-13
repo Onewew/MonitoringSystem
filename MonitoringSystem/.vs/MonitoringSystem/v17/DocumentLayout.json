@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\ui\\operator.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\ui\\operator.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\ui\\machin.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\ui\\machin.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\test.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\test.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\monitoring.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\monitoring.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\login.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|u:\\download\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0434\u0438\u043F\u043B\u043E\u043C\\monitoringsystem\\monitoringsystem\\pages\\info.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\info.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\adminpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\adminpage.xaml.cs||{8B382828-6202-11D1-8870-0000F87579D2}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|u:\\download\\\u0434\u0438\u043F\u043B\u043E\u043C\\\u0434\u0438\u043F\u043B\u043E\u043C\\monitoringsystem\\monitoringsystem\\pages\\monitoring.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\monitoring.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\ui\\operator.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\ui\\operator.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\classes\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\classes\\connection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\classes\\machinelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\classes\\machinelog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\test.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\test.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\ui\\machin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\ui\\machin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\info.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\info.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\adminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\pages\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\pages\\login.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\classes\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\classes\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\classes\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\monitoringsystem\\classes\\createpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124F515C-F314-41AC-B7CE-9EFDE611BF52}|MonitoringSystem\\MonitoringSystem.csproj|solutionrelative:monitoringsystem\\classes\\createpdf.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "info.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\info.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\info.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\info.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\info.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T03:22:19.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Monitoring.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Monitoring.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\Monitoring.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Monitoring.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\Monitoring.xaml.cs",
+              "ViewState": "AQIAAJoAAAAAAAAAAAAQwMAAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-06T01:27:01.038Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Login.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\Login.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Login.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\Login.xaml.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAowBgAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-07T23:12:13.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "test.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\test.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\test.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\test.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\test.xaml.cs",
+              "ViewState": "AQIAAKQAAAAAAAAAAAAowAUBAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-06T02:12:30.556Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Machin.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Machin.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\UI\\Machin.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Machin.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\UI\\Machin.xaml.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAEwDYAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-06T01:14:53.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Monitoring.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Monitoring.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\Monitoring.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Monitoring.xaml",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\Monitoring.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-08T01:58:13.978Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Operator.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Operator.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\UI\\Operator.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Operator.xaml",
+              "RelativeToolTip": "MonitoringSystem\\UI\\Operator.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-06-05T22:43:31.708Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Operator.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Operator.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\UI\\Operator.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Operator.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\UI\\Operator.xaml.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAADkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-06T00:41:44.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminPage.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\AdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\AdminPage.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\AdminPage.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\AdminPage.xaml.cs",
+              "ViewState": "AQIAAMEAAAAAAAAAAAAowAABAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-07T05:06:16.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Machin.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Machin.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\UI\\Machin.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\UI\\Machin.xaml",
+              "RelativeToolTip": "MonitoringSystem\\UI\\Machin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-08T02:33:22.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Connection.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\Connection.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Classes\\Connection.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\Connection.cs",
+              "RelativeToolTip": "MonitoringSystem\\Classes\\Connection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-07T23:05:10.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\MainWindow.xaml.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MonitoringSystem\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAFwAAAAAAAAAAAAYwIUAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-07T22:56:20.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\User.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Classes\\User.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\User.cs",
+              "RelativeToolTip": "MonitoringSystem\\Classes\\User.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-06T00:32:59.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Users.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\Users.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Classes\\Users.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\Users.cs",
+              "RelativeToolTip": "MonitoringSystem\\Classes\\Users.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-07T23:22:14.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "info.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\info.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\info.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\info.xaml",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\info.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-06-07T08:12:51.406Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MachineLog.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\MachineLog.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Classes\\MachineLog.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\MachineLog.cs",
+              "RelativeToolTip": "MonitoringSystem\\Classes\\MachineLog.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-21T12:59:30.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\MainWindow.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\MainWindow.xaml",
+              "RelativeToolTip": "MonitoringSystem\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-07T22:56:20.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AdminPage.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\AdminPage.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\AdminPage.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\AdminPage.xaml",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\AdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-06-05T13:27:56.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Login.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Login.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\Login.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\Login.xaml",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\Login.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-05-07T23:05:47.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CreatePDF.cs",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\CreatePDF.cs",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Classes\\CreatePDF.cs",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Classes\\CreatePDF.cs",
+              "RelativeToolTip": "MonitoringSystem\\Classes\\CreatePDF.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwA8AAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-08T00:34:44.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "test.xaml",
+              "DocumentMoniker": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\test.xaml",
+              "RelativeDocumentMoniker": "MonitoringSystem\\Pages\\test.xaml",
+              "ToolTip": "U:\\Download\\\u0414\u0438\u043F\u043B\u043E\u043C\\\u0414\u0438\u043F\u043B\u043E\u043C\\MonitoringSystem\\MonitoringSystem\\Pages\\test.xaml",
+              "RelativeToolTip": "MonitoringSystem\\Pages\\test.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2024-06-06T20:22:33.186Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

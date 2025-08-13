@@ -1,0 +1,24 @@
+﻿<UserControl x:Class="MonitoringSystem.UI.Machin"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:MonitoringSystem.UI"
+             mc:Ignorable="d">
+    <Border Margin="20" Background="Lavender" BorderBrush="Black" BorderThickness="1" CornerRadius="20" x:Name="Card">
+        <Grid>
+            <Grid x:Name="Preview" Visibility="Visible">
+                <Label x:Name="Number" Grid.Column="1" Content="Станок " FontSize="24" FontWeight="Bold" Margin="20,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="StartDate" Grid.Column="1" Content="Нагрузка: " FontSize="16" Margin="20,40,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="EndDate" Grid.Column="1" Content="Статус: " FontSize="16" Margin="20,70,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="Equipment" Grid.Column="1" Content="Время работы: " FontSize="16" Margin="20,100, 0, 0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="TypeProblem" Content="Название шпинделя: " FontSize="16" Margin="20,130,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="Description" Content="Скорость шпинделя: " FontSize="16" Margin="20,160,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="Client" Content="Название программы: " FontSize="16" Margin="20,190,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Button Click="Report" x:Name="ReportB" HorizontalAlignment="Right" Margin="0,10,20,0" Grid.Column="1" VerticalAlignment="Top" Content="Создать отчет" Background="PeachPuff" BorderBrush="Black" Height="25"  Width="130"/>
+                <Label x:Name="state" Content="Состояние: " FontSize="16" Margin="0,190,20,0" VerticalAlignment="Top" HorizontalAlignment="Right"/>
+                <Button Click="OpenStat" x:Name="Open" HorizontalAlignment="Right" Margin="0,40,20,0" Grid.Column="1" VerticalAlignment="Top" Content="Открыть" Background="PeachPuff" BorderBrush="Black" Height="25"  Width="130"/>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

@@ -1,0 +1,22 @@
+﻿<UserControl x:Class="MonitoringSystem.UI.Operator"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:MonitoringSystem.UI"
+             mc:Ignorable="d">
+    <Border Margin="20" Background="Lavender" BorderBrush="Black" BorderThickness="1" CornerRadius="20">
+        <Grid>
+            <Grid x:Name="Preview">
+                <Label x:Name="OpID" Grid.Column="1" Content="Оператор №" FontSize="24" FontWeight="Bold" Margin="20,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="OpFIO" Grid.Column="1" Content="ФИО: " FontSize="16" Margin="20,40,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="OpLogin" Grid.Column="1" Content="Логин: " FontSize="16" Margin="20,70,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="OpPassword" Grid.Column="1" Content="Пароль: " FontSize="16" Margin="20,100, 0, 0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="OPManufactory1" Content="Цех №" FontSize="16" Margin="20,130,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="OpManufactory2" Content="Цех №" FontSize="16" Margin="20,160,0,0" VerticalAlignment="Top" HorizontalAlignment="Left"/>
+                <Label x:Name="OpRole" Content="Роль:" FontSize="16" Margin="0,40,70,0" VerticalAlignment="Top" HorizontalAlignment="Right"/>
+                <Button Click="Edit" x:Name="EditB" HorizontalAlignment="Right" Margin="0,20,20,0" Grid.Column="1" VerticalAlignment="Top" Content="Изменить" Background="PeachPuff" BorderBrush="Black" Height="25"  Width="130"/>
+            </Grid>
+        </Grid>
+    </Border>
+</UserControl>

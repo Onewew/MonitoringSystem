@@ -1,0 +1,171 @@
+using System;
+using System.IO;
+using System.Security.Cryptography;
+using System.Text;
+
+namespace ConsoleApp1
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            string plainText = "Hello, world!";
+            byte[] key = Encoding.UTF8.GetBytes("MySecretKey12345");
+            byte[] iv = Encoding.UTF8.GetBytes("MyInitialization");
+
+            string fileName = "moncfg.txt";
+            string searchDirectory = $"U:\\";
+
+            //string filePath = "U:\\Download\\ConsoleApp1\\moncfg.txt";
+            string filePath = FindFile(searchDirectory, fileName);
+
+            if (!string.IsNullOrEmpty(filePath))
+            {
+                Console.WriteLine($"Файл найден: {filePath}");
+            }
+
+            byte[] encryptedBytes = Encrypt(plainText, key, iv);
+            string decryptedText = Decrypt(encryptedBytes, key, iv);
+
+            DBConnection.Query($"insert into dbo.*  values('{decryptedText}')");
+
+            try
+            {
+                if (File.Exists(filePath))
+                {
+                    using (StreamReader reader = new StreamReader(filePath))
+                    {
+                        string line;
+                        while ((line = reader.ReadLine()) != null)
+                        {
+                            encryptedBytes = Encrypt(line, key, iv);
+                            using (StreamWriter writer = new StreamWriter(filePath, true))
+                            {
+                                writer.Write(Convert.ToBase64String(encryptedBytes));
+                            }
+                        }
+                    }
+                }
+                else
+                {
+                    Console.WriteLine("Файл не найден.");
+                }
+            }
+            catch (IOException ex)
+            {
+                Console.WriteLine($"Ошибка доступа к файлу: {ex.Message}");
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Произошла ошибка: {ex.Message}");
+            }
+
+            Console.WriteLine("Original text: " + plainText);
+            Console.WriteLine("Encrypted Text: " + Convert.ToBase64String(encryptedBytes));
+            Console.WriteLine("Decrypted Text: " + decryptedText);
+            Console.Write("Нажмите любую клавишу для выхода...");
+            Console.ReadKey();
+        }
+
+        public static byte[] Encrypt(string plainText, byte[] key, byte[] iv)
+        {
+            byte[] encryptedBytes;
+
+            using (AesCryptoServiceProvider aesProvider = new AesCryptoServiceProvider())
+            {
+                aesProvider.Key = key;
+                aesProvider.IV = iv;
+
+                ICryptoTransform encryptor = aesProvider.CreateEncryptor(aesProvider.Key, aesProvider.IV);
+
+                byte[] plainBytes = Encoding.UTF8.GetBytes(plainText);
+
+                using (MemoryStream memoryStream = new MemoryStream())
+                {
+                    using (CryptoStream cryptoStream = new CryptoStream(memoryStream, encryptor, CryptoStreamMode.Write))
+                    {
+                        cryptoStream.Write(plainBytes, 0, plainBytes.Length);
+                        cryptoStream.FlushFinalBlock();
+                    }
+
+                    encryptedBytes = memoryStream.ToArray();
+                }
+            }
+
+            return encryptedBytes;
+        }
+
+        static string FindFile(string searchDirectory, string fileName)
+        {
+            //string[] files = Directory.GetFiles(searchDirectory, fileName, SearchOption.AllDirectories);
+
+            //if (files.Length > 0)
+            //{
+            //    return files[0];
+            //}
+
+            //return null;
+
+            try
+            {
+                // Ищем файлы в текущей директории
+                string[] files = Directory.GetFiles(searchDirectory, fileName);
+
+                // Проверяем, найден ли искомый файл
+                if (files.Length > 0)
+                {
+                    return files[0]; // Возвращаем путь к первому найденному файлу
+                }
+
+                // Рекурсивно ищем файлы в поддиректориях
+                string[] subDirectories = Directory.GetDirectories(searchDirectory);
+                foreach (string subDirectory in subDirectories)
+                {
+                    string filePath = FindFile(subDirectory, fileName);
+
+                    if (!string.IsNullOrEmpty(filePath))
+                    {
+                        return filePath; // Возвращаем путь к найденному файлу в поддиректории
+                    }
+                }
+            }
+            catch (UnauthorizedAccessException)
+            {
+                // Обработка ошибки доступа к директории
+            }
+            catch (Exception ex)
+            {
+                // Обработка других ошибок
+                Console.WriteLine($"Ошибка при поиске файла: {ex.Message}");
+            }
+
+            return null; // Файл не найден
+        }
+
+        public static string Decrypt(byte[] encryptedBytes, byte[] key, byte[] iv)
+        {
+            string decryptedText;
+
+            using (AesCryptoServiceProvider aesProvider = new AesCryptoServiceProvider())
+            {
+                aesProvider.Key = key;
+                aesProvider.IV = iv;
+
+                ICryptoTransform decryptor = aesProvider.CreateDecryptor(aesProvider.Key, aesProvider.IV);
+
+                using (MemoryStream memoryStream = new MemoryStream(encryptedBytes))
+                {
+                    using (CryptoStream cryptoStream = new CryptoStream(memoryStream, decryptor, CryptoStreamMode.Read))
+                    {
+                        using (StreamReader streamReader = new StreamReader(cryptoStream))
+                        {
+                            decryptedText = streamReader.ReadToEnd();
+                        }
+                    }
+                }
+            }
+
+            return decryptedText;
+        }
+    }
+}
